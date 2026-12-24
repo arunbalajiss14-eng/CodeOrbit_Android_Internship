@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="KeyNum">
+        <item name="android:background">@drawable/bg_key</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+    </style>
+
+    <style name="KeyOp" parent="KeyNum">
+        <item name="android:background">@drawable/bg_key_op</item>
+        <item name="android:textColor">#071521</item>
+    </style>
+
+    <style name="KeyClear" parent="KeyNum">
+        <item name="android:background">@drawable/bg_key_clear</item>
+        <item name="android:textColor">#FF647C</item>
+    </style>
+
+</resources>

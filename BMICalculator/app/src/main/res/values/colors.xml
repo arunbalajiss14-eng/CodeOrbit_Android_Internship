@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#080F1E</color>
+    <color name="card_dark">#151F31</color>
+    <color name="card_border">#26364F</color>
+    <color name="primary_teal">#00D6B5</color>
+    <color name="primary_cyan">#00B8E6</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#A5B2C5</color>
+    <color name="success_green">#36D399</color>
+    <color name="warning_orange">#FFB547</color>
+    <color name="danger_red">#FF647C</color>
+</resources>
